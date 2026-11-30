@@ -1,0 +1,90 @@
+body{
+  background: linear-gradient(skyblue,lightgreen); /*En background se define el color del fondo de la página y aquí se combinan dos colores mediante linear gradient. */
+  background-repeat:no-repeat;/*background-repeat no repeat se utiliza para que no repita la imagen y solo la despliegue una vez */
+  background-attachment:fixed; /*Es utilizado para que el fondo o imagen no se desplace junto con la página. */
+  font-family:Arial,Helvetica,sans-serif; /*El font-family nos ayuda a agregar los fonts que queremos usar y si falla el primer font el utilizara el próximo proveído. */
+  margin:0px; /* El margin se utiliza para crear espacio alrededor de un elemento o frontera definida por el programador.*/
+  padding:0px; /* El padding se utiliza para generar o crear espacio alrededor de contenido o crear espacio dentro de un borde definido.*/
+}
+
+h1{
+text-align:center; /*text-align center nos ayuda a colocar el h1 en el centro de la página.*/
+}
+
+h2{
+text-align:center;
+}
+
+h3{
+text-align:center;
+}
+
+p{
+line-height:1.6; /* line-height nos ayuda a definir la altura de las líneas entre oraciones y etc.*/
+font-size:16px; /* font-size nos ayuda a escoger y definir el tamaño de nuestro Font usado.*/
+margin:10px;
+padding:15px;
+text-align:center;
+}
+
+nav ul{
+	display:flex; /* El display flex nos permite distribuir elementos dentro de un contenedor de forma flexible y responsiva.*/
+	justify-content:center; /*Nos permite alinear elementos o contenido dentro de un contenedor flexible hacia el centro de la página.  */
+	gap:20px; /*Define el tamaño del espacio entre las filas o columnas de la página. */
+	list-style:none;
+	padding:10px;
+}
+
+nav a{
+	text-decoration:underline; /*text decoration line se usa para decorar el texto dentro de la página por ejemplo underline, overline y line-through. */
+	color:black; /* color nos ayuda a definir el color usado para los elementos dentro del nav.*/
+	font-weight:bold; /*font-weight se usa para definir los caracteres usados dentro de nuestra página y por ejemplo es usado aquí para que lo que este en el nav sea en estilo bold. */
+}
+
+li{
+line-height:1.6;
+font-size:16px;
+text-align:center;
+list-style-position:inside; /*list style position inside significa que los bullets permanecerán dentro del item list. */
+}
+
+li a{
+	text-decoration:line;
+	color:black;
+	font-weight:bold;
+}
+
+hr{
+border-style:solid; /*Aquí podemos definir el estilo del border y en nuestra página se utilizó en estilo solid. */
+border-color:black; /* Aquí se define el color del border.*/
+}
+
+fieldset{
+margin:20px auto; /*auto se usa para centralizar horizontalmente un elemento dentro del margen del contendor. */
+padding:20px;
+background-color:white;
+border:5px solid;
+border-width:5px; /*Establece el ancho de los cuatro border y sus elementos.*/
+border-radius:10px; /*El border radius se usa para redondear las esquinas de un borde. */
+width:550px 
+}
+
+.center{ /*El class center se usa para centralizar elementos horizontalmente. */
+display:block; /*Se usa para convertir el elemento en un bloque que acepte los márgenes auto dentro de la página. */
+margin-left:auto;
+margin-right:auto;
+}
+@media screen and (max-width:600px){ /*Esta etiqueta nos ayuda a desplegar la página en pantallas pequeñas como celulares o tabletas. */
+	nav ul{
+		flex-direction:column; /*flex direction colum permite al menú flex verse verticalmente para usuarios en teléfonos o tabletas. */
+		align-items:center; /*Nos permite centralizar los elementos del menú de forma horizontal.*/
+	}
+	h1{
+		font-size:1.5rem; /*Se utiliza para definir el tamaño del texto y se usa para diseños responsivos. */
+	}
+}
+
+
+/*IA utilizada Gemini */
+/* Utilizado para Entender los Media queries y flexbox/grid*/
+/*Códigos proveídos= @media screen and (max-width:600px), font-size:1.5rem, display: flex; */
