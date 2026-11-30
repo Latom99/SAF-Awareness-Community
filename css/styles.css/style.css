@@ -84,7 +84,14 @@ margin-right:auto;
 	}
 }
 
+@media screen and (max-width: 600px) { /*Sección realizada con ayuda de IA para proveer código y estructura*/
+  body { padding: 10px; box-sizing: border-box; }
+  img { max-width: 100%; height: auto; display: block; margin: 10px auto; }
+  fieldset { width: 90%; max-width: 100%; box-sizing: border-box; margin: 15px auto; } 
+  nav ul { flex-direction: column; align-items: center; padding: 0; } /*Nos permite centralizar los elementos del menú de forma horizontal.Ademas el flex direction colum permite al menú flex verse verticalmente para usuarios en teléfonos o tabletas.*/
+  h1 { font-size: 1.5rem; } /*Se utiliza para definir el tamaño del texto y se usa para diseños responsivos. */
+}
 
 /*IA utilizada Gemini */
-/* Utilizado para Entender los Media queries y flexbox/grid*/
+/* Utilizado para Entender los Media queries, flexbox/grid y los media screen para usuarios de dispositivos como tabletas o teléfonos.*/
 /*Códigos proveídos= @media screen and (max-width:600px), font-size:1.5rem, display: flex; */
